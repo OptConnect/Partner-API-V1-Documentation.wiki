@@ -20,9 +20,9 @@ The application-only auth flow follows these steps:
 With BASIC auth using the consumer credentials 
  > 'Authorization':'basic mycred123', 'Content-Type':'application/json'
 
-    POST oauth2/token -----> {"tokenType":"bearer","accessToken":"xyz"}
+    POST oauth2/token -----> {"tokenType":"bearer","accessToken":"my_token"}
 
-    POST oauth2/invalidate_token {"accessToken":"xyz"} -----> {"accessToken":"xyz"}
+    POST oauth2/invalidate_token {"accessToken":"my_token"} -----> {"accessToken":"my_token"}
 
 With BEARER auth using the bearer token 
 > 'Authorization':'bearer xyz'
@@ -40,36 +40,33 @@ With BEARER auth using the bearer token
 ##### Convert the key and secret to a credential by format "key" + ":" + "secret"
 
     Place in the header as basic auth:
-    'Authorization', 'basic .47tu7d94FwhHM7210F1Y:6jhtgmaZ.JukUFzDCQqWJWBLuuUurQdm3ku5TEQ_g'
+    'Authorization', 'basic my_key:my_secret'
 
 ##### Obtain a bearer token
 Note: susequent calls to POST oauth2/token will create a new token and replace the old one.
 
 Tokens expire within an hour.
 
-    POST https://ocp-api.grantvictor.com/oauth2/token HTTP/1.1
-    Authorization: basic .47tu7d94FwhHM7210F1Y:6jhtgmaZ.JukUFzDCQqWJWBLuuUurQdm3ku5TEQ_g
+    POST https://api.grantvictor.com/oauth2/token HTTP/1.1
+    Authorization: basic my_key:my_secret
     Content-Type: text/plain;charset=UTF-8
 
 on 200 Ok
 
     {
       "tokenType" : "bearer",
-      "accessToken" : "WXKGJg.Bu-hrWk1TiAB9F0XZRxnE8Di_"
+      "accessToken" : "my_token"
     }
 
 ##### Authenticate API requests with a bearer token e.g. GET /apps/{appId}
 
     GET /apps/636 HTTP/1.1
-    Authorization: bearer WXKGJg.Bu-hrWk1TiAB9F0XZRxnE8Di_
+    Authorization: bearer my_token
     Accept: */*
-    Accept-Encoding: gzip,deflate,sdch
-    Accept-Language: en-US,en;q=0.8
 
 on 200 Ok
-
     {
-      "id" : 636,
-      "name" : "Pioneer Co",
-      "ts" : 1383925051976
+    "id" : 88,
+    "name" : "Pioneer Co",
+    "ts" : 1383861882787
     }
