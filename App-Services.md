@@ -11,10 +11,8 @@ The simple relationship:
 This service returns the App associated with the bearer token.  It requires role User.
 
     GET /app HTTP/1.1
-    Authorization: bearer EsaTP-K5u2RqbwuMTHOcDekJo5CFVQMp
+    Authorization: bearer my_token
     Accept: */*
-    Accept-Encoding: gzip,deflate,sdch
-    Accept-Language: en-US,en;q=0.8
 
 200 Ok
 
@@ -22,7 +20,7 @@ This service returns the App associated with the bearer token.  It requires role
     Content-Type: text/plain; charset=utf-8
     Content-Length: 65
     {
-      "id" : 636,
-      "name" : "Pioneer Co",
-      "ts" : 1383925051976
+    "id" : 88,
+    "name" : "Pioneer Co",
+    "ts" : 1383861882787
     }
