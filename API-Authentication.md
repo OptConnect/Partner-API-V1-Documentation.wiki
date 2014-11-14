@@ -65,6 +65,7 @@ on 200 Ok
     Accept: */*
 
 on 200 Ok
+
     {
     "id" : 88,
     "name" : "Pioneer Co",
