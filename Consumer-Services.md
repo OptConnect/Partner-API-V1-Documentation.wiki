@@ -6,8 +6,6 @@ The service does not return the credentials stored in the database, they are mas
     GET /consumer HTTP/1.1
     Authorization: bearer my_token
     Accept: */*
-    Accept-Encoding: gzip,deflate,sdch
-    Accept-Language: en-US,en;q=0.8
 
 200 Ok
 
