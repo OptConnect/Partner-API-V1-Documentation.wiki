@@ -1,7 +1,7 @@
 #### GET /consumer
 This service returns the Consumer associated with the bearer token.  It requires role User.
 
-The service does not return the credentials stored in the database, they are masked with a "hidden" value.
+The service does not return the key or secret stored in the database, they are masked with a "hidden" value.
 
     GET /consumer HTTP/1.1
     Authorization: bearer my_token
