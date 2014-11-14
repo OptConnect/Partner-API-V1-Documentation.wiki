@@ -13,10 +13,10 @@ The service does not return the credentials stored in the database, they are mas
     Content-Type: text/plain; charset=utf-8
     Content-Length: 125
     {
-      "id" : 486,
-      "appId" : 956,
-      "name" : "Pioneer Co",
-      "key" : "hidden",
-      "secret" : "hidden",
-      "roles" : [ "user" ]
+    "id" : 218,
+    "appId" : 88,
+    "name" : "Pioneer Co",
+    "key" : "hidden",
+    "secret" : "hidden",
+    "roles" : [ "user" ]
     }
