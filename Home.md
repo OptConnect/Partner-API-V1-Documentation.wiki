@@ -19,3 +19,8 @@ API user level services available to partners.
 ### Services
 
 Services provided to partners for integrating with OCP or other systems.
+
+* [[OCP Customer Services]]
+* [[OCP Device Services]]
+* [[OCP Device Action Services]]
+
