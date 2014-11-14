@@ -18,7 +18,6 @@ This service returns the App associated with the bearer token.  It requires role
 
     HTTP/1.1 200 OK
     Content-Type: text/plain; charset=utf-8
-    Content-Length: 65
     {
     "id" : 88,
     "name" : "Pioneer Co",
