@@ -32,3 +32,5 @@ This service returns the Device details associated with the Customer identified 
 
 
 #### GET  /v1/ocp/customers/{cid}/devices/{did}/optreboot_client 
+
+This service provides the ClientDevice record representing the hardware necessary to perform the OptReboot service.  If no ClientDevice is detected for the Device specified, empty Json will be returned.
