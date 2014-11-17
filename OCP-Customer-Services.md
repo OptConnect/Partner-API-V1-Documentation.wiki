@@ -37,16 +37,16 @@ On 200
       "ocpCustomerIds" : [ 1649 ]
     }
 
-#### GET    /v1/ocp/customers/:cid
+#### GET    /v1/ocp/customers/{cid}
 
 This service will provide the Customer record for the id provided.  The calling Consumer's App must be permitted to access the customer id.
 
 
-#### GET    /v1/ocp/customers/:cid/enrollment_level 
+#### GET    /v1/ocp/customers/{cid}/enrollment_level 
 
 This service will provide the Customer enrollment level for the customer id provided.  The calling Consumer's App must be permitted to access the customer id.
 
 
-#### GET    /v1/ocp/customers/:cid/customer_profile 
+#### GET    /v1/ocp/customers/{cid}/customer_profile 
 
 This service will provide the Customer record for the id provided.  The calling Consumer's App must be permitted to access the customer id.
