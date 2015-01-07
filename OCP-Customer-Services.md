@@ -64,7 +64,7 @@ This service will provide the Customer enrollment level for the customer id prov
     Authorization: bearer my_token
     Accept: */*
 
-On 200
+On 501
 
     {
       "message" : "Not Yet Implemented.",
