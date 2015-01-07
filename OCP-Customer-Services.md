@@ -39,7 +39,20 @@ On 200
 
 #### GET    /v1/ocp/customers/{cid}
 
+
 This service will provide the Customer record for the id provided.  The calling Consumer's App must be permitted to access the customer id.
+
+    GET /v1/ocp/customers/1649 HTTP/1.1
+    Authorization: bearer my_token
+    Accept: */*
+
+On 200
+
+    {
+      "id" : 1649,
+      "nsid" : 33333333,
+      "name" : "Acme ATM"
+    }
 
 
 #### GET    /v1/ocp/customers/{cid}/enrollment_level 
@@ -47,6 +60,40 @@ This service will provide the Customer record for the id provided.  The calling 
 This service will provide the Customer enrollment level for the customer id provided.  The calling Consumer's App must be permitted to access the customer id.
 
 
+    GET /v1/ocp/customers/1649/enrollment_level HTTP/1.1
+    Authorization: bearer my_token
+    Accept: */*
+
+On 200
+
+    {
+      "message" : "Not Yet Implemented.",
+      "documentationUrl" : "https://github.com/grantvictor/Partner-API-V1-Documentation/wiki"
+    }
+
+
 #### GET    /v1/ocp/customers/{cid}/customer_profile 
 
 This service will provide the Customer record for the id provided.  The calling Consumer's App must be permitted to access the customer id.
+
+    GET /v1/ocp/customers/1649/customer_profile HTTP/1.1
+    Authorization: bearer my_token
+    Accept: */*
+
+On 200
+
+    {
+      "id" : 1649,
+      "customer" : {
+        "id" : 1649,
+        "nsid" : 33333333,
+        "name" : "Acme ATM"
+      },
+      "canviewip" : false,
+      "canaccessip" : false,
+      "isrms" : false,
+      "email" : "doug.do@acmeatm.zzz",
+      "ocpenrollmentlast" : "Premium",
+      "ocpservices" : [ "" ],
+      "deviceSubsetStartTime" : 0
+    }
